@@ -1,7 +1,13 @@
 {
   "changelogUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/CHANGELOG.md",
-  "releaseNotes": "v1.0：新建英语兔3500词网页版——以专升本700词 v3.10 为母版复制换词库，3504词按英语兔词频顺序分36天（每天100个、Day36 4个），界面功能全保留，存档独立（RABBIT3500_），发音先在线、语音包制作中。",
+  "releaseNotes": "v1.1：离线语音包 v1 上线——英语兔原声裁剪（双读词英音/美音分开、单读词英美共用原声），7006条/约35MB，顶栏「下载资源包」可下载导入；词库、36天、存档不变。",
+  "voicePack": {
+    "sha256": "46886cef0e95535114aff020eea5071a803ada167661730ee94124bd975ae82d",
+    "size": 37151091,
+    "url": "https://github.com/qingling231011/english-rabbit-3500/releases/download/voice-pack-v1/rabbit3500-voice-pack-v1.zip",
+    "version": "1"
+  },
   "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/index.html",
-  "webSha256": "e1aa10836652951b58bd38acb330528b35275e009bbf1e3a8705f6e12c824fbf",
-  "webVersion": "1.0"
+  "webSha256": "ffc98f98f18e2adc6c2a704fb99d2b976bea8027e27bffd4aefc827cd740489b",
+  "webVersion": "1.1"
 }
