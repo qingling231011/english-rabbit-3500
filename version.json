@@ -1,0 +1,7 @@
+{
+  "changelogUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/CHANGELOG.md",
+  "releaseNotes": "v1.0：新建英语兔3500词网页版——以专升本700词 v3.10 为母版复制换词库，3504词按英语兔词频顺序分36天（每天100个、Day36 4个），界面功能全保留，存档独立（RABBIT3500_），发音先在线、语音包制作中。",
+  "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/index.html",
+  "webSha256": "e1aa10836652951b58bd38acb330528b35275e009bbf1e3a8705f6e12c824fbf",
+  "webVersion": "1.0"
+}
