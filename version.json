@@ -2,12 +2,12 @@
   "changelogUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/CHANGELOG.md",
   "releaseNotes": "v1.2：语音包 v2 修复读音错位（v1 把上一词中文释义误切成读音，如 of 读成「又」），全局重新对齐裁剪，7006条/约35MB；请重新下载导入 v2，旧包 v1 保留。词库、36天、存档不变。",
   "voicePack": {
-    "sha256": "69503fc93851c89dcb5c500206581713fcc6555dba1c84bcaeae74e2ccecea6a",
-    "size": 34923173,
+    "sha256": "0135417b907c0f3f4cfec3eb1bbc552ab109359e291dad8fb0f932a7ba8fc1ac",
+    "size": 34621022,
     "url": "https://github.com/qingling231011/english-rabbit-3500/releases/download/voice-pack-v2/rabbit3500-voice-pack-v2.zip",
     "version": "2"
   },
   "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/index.html",
-  "webSha256": "27ac5bffcca06265282d8979c376b04df275329832a2cd081ee08dc05be17fc8",
+  "webSha256": "b1c694e0640fac9caae4a79e0d845d07709baab8603a4d44d37be229b44be9a3",
   "webVersion": "1.2"
 }
