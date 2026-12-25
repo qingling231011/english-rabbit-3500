@@ -11623,13 +11623,14 @@
     // 播放（播放不看包版本），检测到新包只提示下载，导入/下载新包校验
     // 全部通过才替换并删旧数据，失败保留旧包（见 importVoicePackFile
     // 单事务与壳端暂存替换）。
-    // v1.1：3500版语音包 v1 已发布（英语兔原声裁剪：双读词英/美分开，
-    // 单读词英美共用同一原声；Release voice-pack-v1 独立文件，旧包不替换）。
+    // v1.2：语音包 v2 修复错位——v1 把上一词释义段误切为读音
+    // （如 of 切成「又」），v2 全局重新对齐裁剪；Release voice-pack-v2
+    // 独立文件，旧包 v1 保留不替换，导入 v2 校验通过才替换。
     const VOICE_PACK_FALLBACK_CONFIG = {
-      version: "1",
-      url: "https://github.com/qingling231011/english-rabbit-3500/releases/download/voice-pack-v1/rabbit3500-voice-pack-v1.zip",
-      size: 37151091,
-      sha256: "46886cef0e95535114aff020eea5071a803ada167661730ee94124bd975ae82d"
+      version: "2",
+      url: "https://github.com/qingling231011/english-rabbit-3500/releases/download/voice-pack-v2/rabbit3500-voice-pack-v2.zip",
+      size: 34923173,
+      sha256: "69503fc93851c89dcb5c500206581713fcc6555dba1c84bcaeae74e2ccecea6a"
     };
     let voicePackRemoteConfig = { ...VOICE_PACK_FALLBACK_CONFIG };
     let voicePackConfigPromise = null;
@@ -18014,7 +18015,7 @@
     // 就重复）。发布清单：WEB_VERSION 是内嵌版本号，每版发布必须与
     // version.json 的 webVersion 同步 bump，两处不一致检查更新就会误报。
     // =========================================================================
-    const WEB_VERSION = "1.1";
+    const WEB_VERSION = "1.2";
     let changelogLoaded = false;
 
     function isInAppShell() {

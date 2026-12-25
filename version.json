@@ -1,13 +1,13 @@
 {
   "changelogUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/CHANGELOG.md",
-  "releaseNotes": "v1.1：离线语音包 v1 上线——英语兔原声裁剪（双读词英音/美音分开、单读词英美共用原声），7006条/约35MB，顶栏「下载资源包」可下载导入；词库、36天、存档不变。",
+  "releaseNotes": "v1.2：语音包 v2 修复读音错位（v1 把上一词中文释义误切成读音，如 of 读成「又」），全局重新对齐裁剪，7006条/约35MB；请重新下载导入 v2，旧包 v1 保留。词库、36天、存档不变。",
   "voicePack": {
-    "sha256": "46886cef0e95535114aff020eea5071a803ada167661730ee94124bd975ae82d",
-    "size": 37151091,
-    "url": "https://github.com/qingling231011/english-rabbit-3500/releases/download/voice-pack-v1/rabbit3500-voice-pack-v1.zip",
-    "version": "1"
+    "sha256": "69503fc93851c89dcb5c500206581713fcc6555dba1c84bcaeae74e2ccecea6a",
+    "size": 34923173,
+    "url": "https://github.com/qingling231011/english-rabbit-3500/releases/download/voice-pack-v2/rabbit3500-voice-pack-v2.zip",
+    "version": "2"
   },
   "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/index.html",
-  "webSha256": "ffc98f98f18e2adc6c2a704fb99d2b976bea8027e27bffd4aefc827cd740489b",
-  "webVersion": "1.1"
+  "webSha256": "27ac5bffcca06265282d8979c376b04df275329832a2cd081ee08dc05be17fc8",
+  "webVersion": "1.2"
 }
