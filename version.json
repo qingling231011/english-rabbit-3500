@@ -1,6 +1,6 @@
 {
   "changelogUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/CHANGELOG.md",
-  "releaseNotes": "v1.6：语音包 v4 全量审计逐条修复错位425处，跨词共用清零；Polish/CD-ROM音标释义修正。请重新下载导入 v4，旧包保留。",
+  "releaseNotes": "v1.7：导入存档加 app 归属校验防串档（别家备份拒绝、旧版无 app 字段兼容），打卡天数限 1–36；词库审计修正70条（同形异音双读、释义污染清理、格式统一），文档同步。语音包仍 v4，不用重新下载。",
   "voicePack": {
     "sha256": "9656e2576a8e28c34f210ac29ec442f5c1b84b68e6b4b7bd79268ff075c14de2",
     "size": 35374246,
@@ -8,6 +8,6 @@
     "version": "4"
   },
   "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/index.html",
-  "webSha256": "e6cac593b8ecd8e6471faaf2bca9b13544a2c562ba1ff4d585afcf31f1f72003",
-  "webVersion": "1.6"
+  "webSha256": "462c500a5d52829cab66ef2180f4333f44e5b6ea53cd79532cd7fe2988f9d2e7",
+  "webVersion": "1.7"
 }
