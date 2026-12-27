@@ -5784,8 +5784,8 @@
       {"id": "W-2861", "day": 29, "num": "词 2861", "word": "facial", "phonetic": "/ˈfeɪʃəl/", "pos": "n.", "meaning": "n.美颜，脸部按摩 adj.脸的，表面的，脸部用的。", "phrase": "", "derivatives": "", "related_words": []},
       {"id": "W-2862", "day": 29, "num": "词 2862", "word": "x-ray", "phonetic": "/ˈeksˌreɪ/", "pos": "adj.", "meaning": "adj.X射线的 v.用X光检查，照X光。", "phrase": "", "derivatives": "", "related_words": []},
       {"id": "W-2863", "day": 29, "num": "词 2863", "word": "antique", "phonetic": "/ænˈtiːk/", "pos": "n.", "meaning": "n.古董，古物 adj.古老的，古风的。", "phrase": "", "derivatives": "", "related_words": []},
-      {"id": "W-2864", "day": 29, "num": "词 2864", "word": "Polish", "phonetic": "/ˈpɑːlɪʃ/", "pos": "adj.", "meaning": "adj.波兰的 n.光泽 v.擦亮，擦去，变得光亮。", "phrase": "", "derivatives": "", "related_words": []},
-      {"id": "W-2865", "day": 29, "num": "词 2865", "word": "polish", "phonetic": "/ˈpɑːlɪʃ/", "pos": "v.", "meaning": "v.擦亮 n.擦光剂，亮光剂。", "phrase": "", "derivatives": "", "related_words": []},
+      {"id": "W-2864", "day": 29, "num": "词 2864", "word": "Polish", "phonetic": "/ˈpəʊlɪʃ/（英）/ˈpoʊlɪʃ/（美）", "pos": "adj.", "meaning": "adj.波兰的。", "phrase": "", "derivatives": "", "related_words": []},
+      {"id": "W-2865", "day": 29, "num": "词 2865", "word": "polish", "phonetic": "/ˈpɒlɪʃ/（英）/ˈpɑːlɪʃ/（美）", "pos": "v.", "meaning": "v.擦亮 n.擦光剂，亮光剂。", "phrase": "", "derivatives": "", "related_words": []},
       {"id": "W-2866", "day": 29, "num": "词 2866", "word": "skate", "phonetic": "/skeɪt/", "pos": "n.", "meaning": "n.溜冰，冰鞋 v.滑冰，滑过。", "phrase": "", "derivatives": "", "related_words": []},
       {"id": "W-2867", "day": 29, "num": "词 2867", "word": "deed", "phonetic": "/diːd/", "pos": "n.", "meaning": "n.行为，实行 v.立契转让。", "phrase": "", "derivatives": "", "related_words": []},
       {"id": "W-2868", "day": 29, "num": "词 2868", "word": "lively", "phonetic": "/ˈlaɪvli/", "pos": "adj.", "meaning": "活泼的，生动的。", "phrase": "", "derivatives": "", "related_words": []},
@@ -6227,7 +6227,7 @@
       {"id": "W-3304", "day": 34, "num": "词 3304", "word": "unmarried", "phonetic": "/ʌnˈmærɪd/（英）/ənˈmeriːd/（美）", "pos": "adj.", "meaning": "未婚的。", "phrase": "", "derivatives": "", "related_words": []},
       {"id": "W-3305", "day": 34, "num": "词 3305", "word": "kite", "phonetic": "/kaɪt/", "pos": "n.", "meaning": "n.风筝，筝帆 v.象风筝一样飞，轻快地移动。", "phrase": "", "derivatives": "", "related_words": []},
       {"id": "W-3306", "day": 34, "num": "词 3306", "word": "unhealthy", "phonetic": "/ʌnˈhelθi/", "pos": "adj.", "meaning": "不健康的。", "phrase": "", "derivatives": "", "related_words": []},
-      {"id": "W-3307", "day": 34, "num": "词 3307", "word": "CD-ROM", "phonetic": "", "pos": "abbr.", "meaning": "（只读）光盘驱动器。", "phrase": "", "derivatives": "", "related_words": []},
+      {"id": "W-3307", "day": 34, "num": "词 3307", "word": "CD-ROM", "phonetic": "/ˌsiːdiːˈrɒm/（英）/ˌsiːdiːˈrɑːm/（美）", "pos": "abbr.", "meaning": "（只读）光盘驱动器。", "phrase": "", "derivatives": "", "related_words": []},
       {"id": "W-3308", "day": 34, "num": "词 3308", "word": "starvation", "phonetic": "/stɑːˈveɪʃən/（英）/stɑːrˈveɪʃən/（美）", "pos": "n.", "meaning": "饥饿，饿死。", "phrase": "", "derivatives": "", "related_words": []},
       {"id": "W-3309", "day": 34, "num": "词 3309", "word": "snowy", "phonetic": "/snəʊi/（英）/snoʊi/（美）", "pos": "adj.", "meaning": "多雪的，雪的，下雪的。", "phrase": "", "derivatives": "", "related_words": []},
       {"id": "W-3310", "day": 34, "num": "词 3310", "word": "rot", "phonetic": "/rɒt/（英）/rɑːt/（美）", "pos": "n.", "meaning": "n.腐烂，腐蚀，败坏 v.腐烂，烂，使腐烂。", "phrase": "", "derivatives": "", "related_words": []},
@@ -11635,14 +11635,14 @@
     // 播放（播放不看包版本），检测到新包只提示下载，导入/下载新包校验
     // 全部通过才替换并删旧数据，失败保留旧包（见 importVoicePackFile
     // 单事务与壳端暂存替换）。
-    // v1.5：语音包 v3 按校对后3516词重切——B站视频单词卡边界映射到
-    // 音频段作画面锚点切分 + 读音段局部修复；Release voice-pack-v3
-    // 独立文件，旧包 v1/v2 保留不替换，导入 v3 校验通过才替换。
+    // v1.6：语音包 v4 全量转写审计后逐条修复错位（425处）；Release
+    // voice-pack-v4 独立文件，旧包 v1/v2/v3 保留不替换，导入 v4 校验
+    // 通过才替换、失败保留旧包。
     const VOICE_PACK_FALLBACK_CONFIG = {
-      version: "3",
-      url: "https://github.com/qingling231011/english-rabbit-3500/releases/download/voice-pack-v3/rabbit3500-voice-pack-v3.zip",
-      size: 35646806,
-      sha256: "8c3b91a92758b231306e0eeb62883b362d05c4ebd3ee7b57bf27b6b798faec2a"
+      version: "4",
+      url: "https://github.com/qingling231011/english-rabbit-3500/releases/download/voice-pack-v4/rabbit3500-voice-pack-v4.zip",
+      size: 35374246,
+      sha256: "9656e2576a8e28c34f210ac29ec442f5c1b84b68e6b4b7bd79268ff075c14de2"
     };
     let voicePackRemoteConfig = { ...VOICE_PACK_FALLBACK_CONFIG };
     let voicePackConfigPromise = null;
@@ -18027,7 +18027,7 @@
     // 就重复）。发布清单：WEB_VERSION 是内嵌版本号，每版发布必须与
     // version.json 的 webVersion 同步 bump，两处不一致检查更新就会误报。
     // =========================================================================
-    const WEB_VERSION = "1.5";
+    const WEB_VERSION = "1.6";
     let changelogLoaded = false;
 
     function isInAppShell() {
