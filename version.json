@@ -1,13 +1,13 @@
 {
   "changelogUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/CHANGELOG.md",
-  "releaseNotes": "v1.8：语音包换有道真人音 v5（原声裁剪错位压不干净），3516词英美+示范短语共7034条，请重新下载导入；旧原声包 v1-v4 保留，导入校验通过才替换、失败保留旧包。词库与学习进度不变。",
+  "releaseNotes": "v1.9：词表层面收尾——重复词 ok/OK 只保留 OK（3515词，Day36为15个），Labour 按视频卡改释义为劳动党保留；778起释义按四川专升本口径全量核对修正991条+词表问题26条；语音包 v6 与新词表对齐7032条，请重新下载导入，旧包保留、导入校验通过才替换。删词后编号顺延，学习记录按编号保留、对应词会变。",
   "voicePack": {
-    "sha256": "30756b78de8f54beaf60a6a6ff9e1bf68bae508ffafff6e0ef3316f3b415dc66",
-    "size": 85949151,
-    "url": "https://github.com/qingling231011/english-rabbit-3500/releases/download/voice-pack-v5/rabbit3500-voice-pack-v5.zip",
-    "version": "5"
+    "sha256": "d9d9c4a24699edf7eb823c720ca73d2ff88e12b0a1ea2c4da145bac18bb793de",
+    "size": 55000962,
+    "url": "https://github.com/qingling231011/english-rabbit-3500/releases/download/voice-pack-v6/rabbit3500-voice-pack-v6.zip",
+    "version": "6"
   },
   "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/index.html",
-  "webSha256": "63b46f37610f0c90e29272bb70e03494796a00d0ea8e4f98b029e1263a2d912e",
-  "webVersion": "1.8"
+  "webSha256": "772190153721bac0cae90d4730510a8b4939c81b43242273f651819dd33fd059",
+  "webVersion": "1.9"
 }
