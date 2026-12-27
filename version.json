@@ -1,6 +1,6 @@
 {
   "changelogUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/CHANGELOG.md",
-  "releaseNotes": "v1.9：词表层面收尾——重复词 ok/OK 只保留 OK（3515词，Day36为15个），Labour 按视频卡改释义为劳动党保留；778起释义按四川专升本口径全量核对修正991条+词表问题26条；语音包 v6 与新词表对齐7032条，请重新下载导入，旧包保留、导入校验通过才替换。删词后编号顺延，学习记录按编号保留、对应词会变。",
+  "releaseNotes": "v1.10：修正 wound 音标 /waʊnd/→/wuːnd/（伤口义）；其余同 v1.9（3515词、释义专升本口径修正、语音包 v6 对齐，请重新下载导入，旧包保留）。",
   "voicePack": {
     "sha256": "d9d9c4a24699edf7eb823c720ca73d2ff88e12b0a1ea2c4da145bac18bb793de",
     "size": 55000962,
@@ -8,6 +8,6 @@
     "version": "6"
   },
   "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/index.html",
-  "webSha256": "772190153721bac0cae90d4730510a8b4939c81b43242273f651819dd33fd059",
-  "webVersion": "1.9"
+  "webSha256": "ffae211904ffa636f9ecf703570a1d17201eed3e00e2e9060088058c672f0070",
+  "webVersion": "1.10"
 }
