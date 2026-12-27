@@ -2838,7 +2838,7 @@
         <button onclick="closeVoicePackModal()" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold flex items-center justify-center">✕</button>
       </div>
       <div id="voice-pack-status" class="rounded-2xl bg-slate-50 border border-slate-200 p-3.5 text-sm font-bold text-slate-700">正在读取资源包状态…</div>
-      <div id="voice-pack-desc" class="text-sm text-slate-600 leading-relaxed">语音资源包可离线听英语兔原声。第一步点「下载包文件」保存资源包，第二步点「导入资源包」选择刚下载的文件。</div>
+      <div id="voice-pack-desc" class="text-sm text-slate-600 leading-relaxed">语音资源包可离线听有道真人发音。第一步点「下载包文件」保存资源包，第二步点「导入资源包」选择刚下载的文件。</div>
       <div id="voice-pack-update-result" class="hidden text-sm font-bold text-slate-700"></div>
       <div id="voice-pack-progress" class="hidden text-sm font-bold text-[#1e3a8a]"></div>
       <div class="flex flex-wrap gap-2.5">
@@ -11650,11 +11650,14 @@
     // v1.6：语音包 v4 全量转写审计后逐条修复错位（425处）；Release
     // voice-pack-v4 独立文件，旧包 v1/v2/v3 保留不替换，导入 v4 校验
     // 通过才替换、失败保留旧包。
+    // v1.8：语音包 v5 改有道真人音（英语兔原声裁剪错位压不干净，泰英
+    // 拍板换有道包）；Release voice-pack-v5 独立文件，旧原声包 v1-v4
+    // 保留不替换，导入 v5 校验通过才替换、失败保留旧包。
     const VOICE_PACK_FALLBACK_CONFIG = {
-      version: "4",
-      url: "https://github.com/qingling231011/english-rabbit-3500/releases/download/voice-pack-v4/rabbit3500-voice-pack-v4.zip",
-      size: 35374246,
-      sha256: "9656e2576a8e28c34f210ac29ec442f5c1b84b68e6b4b7bd79268ff075c14de2"
+      version: "5",
+      url: "https://github.com/qingling231011/english-rabbit-3500/releases/download/voice-pack-v5/rabbit3500-voice-pack-v5.zip",
+      size: 85949151,
+      sha256: "30756b78de8f54beaf60a6a6ff9e1bf68bae508ffafff6e0ef3316f3b415dc66"
     };
     let voicePackRemoteConfig = { ...VOICE_PACK_FALLBACK_CONFIG };
     let voicePackConfigPromise = null;
@@ -11900,7 +11903,7 @@
       }
       if (dlBtn) dlBtn.classList.add("hidden");
       if (fileBtn) fileBtn.classList.toggle("hidden", !(voicePackRemoteConfig && voicePackRemoteConfig.url));
-      if (descEl) descEl.textContent = voicePackRemoteConfig && voicePackRemoteConfig.url ? "语音资源包可离线听真人发音。第一步点「下载包文件」保存资源包，第二步点「导入资源包」选择刚下载的文件。已装的旧包照常能用；新包导入成功后自动替换并删掉旧包，失败则保留旧包，不留两份。" : "语音资源包可离线听英语兔原声。第一步点「下载包文件」保存资源包，第二步点「导入资源包」选择刚下载的文件。";
+      if (descEl) descEl.textContent = voicePackRemoteConfig && voicePackRemoteConfig.url ? "语音资源包可离线听有道真人发音。第一步点「下载包文件」保存资源包，第二步点「导入资源包」选择刚下载的文件。已装的旧包照常能用；新包导入成功后自动替换并删掉旧包，失败则保留旧包，不留两份。" : "语音资源包可离线听有道真人发音。第一步点「下载包文件」保存资源包，第二步点「导入资源包」选择刚下载的文件。";
       if (voicePackMeta) {
         const count = voicePackMeta.imported != null ? voicePackMeta.imported : voicePackKeys.size;
         statusEl.textContent = "已导入 " + count + " 条 · " + formatVoicePackBytes(voicePackMeta.totalBytes) +
@@ -11908,7 +11911,7 @@
       } else if (voicePackKeys.size > 0) {
         statusEl.textContent = "已导入 " + voicePackKeys.size + " 条（无包版本信息）";
       } else {
-        statusEl.textContent = voicePackRemoteConfig && voicePackRemoteConfig.url ? "未导入资源包。导入后点读优先播本地真人发音，没导入的条目仍走在线发音。" : "未导入资源包。导入后点读优先播本地原声，没导入的条目仍走在线发音。";
+        statusEl.textContent = voicePackRemoteConfig && voicePackRemoteConfig.url ? "未导入资源包。导入后点读优先播本地有道真人发音，没导入的条目仍走在线发音。" : "未导入资源包。导入后点读优先播本地有道真人发音，没导入的条目仍走在线发音。";
       }
     }
     function openVoicePackModal() {
@@ -18041,7 +18044,7 @@
     // 就重复）。发布清单：WEB_VERSION 是内嵌版本号，每版发布必须与
     // version.json 的 webVersion 同步 bump，两处不一致检查更新就会误报。
     // =========================================================================
-    const WEB_VERSION = "1.7";
+    const WEB_VERSION = "1.8";
     let changelogLoaded = false;
 
     function isInAppShell() {

@@ -1,13 +1,13 @@
 {
   "changelogUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/CHANGELOG.md",
-  "releaseNotes": "v1.7：导入存档加 app 归属校验防串档（别家备份拒绝、旧版无 app 字段兼容），打卡天数限 1–36；词库审计修正70条（同形异音双读、释义污染清理、格式统一），文档同步。语音包仍 v4，不用重新下载。",
+  "releaseNotes": "v1.8：语音包换有道真人音 v5（原声裁剪错位压不干净），3516词英美+示范短语共7034条，请重新下载导入；旧原声包 v1-v4 保留，导入校验通过才替换、失败保留旧包。词库与学习进度不变。",
   "voicePack": {
-    "sha256": "9656e2576a8e28c34f210ac29ec442f5c1b84b68e6b4b7bd79268ff075c14de2",
-    "size": 35374246,
-    "url": "https://github.com/qingling231011/english-rabbit-3500/releases/download/voice-pack-v4/rabbit3500-voice-pack-v4.zip",
-    "version": "4"
+    "sha256": "30756b78de8f54beaf60a6a6ff9e1bf68bae508ffafff6e0ef3316f3b415dc66",
+    "size": 85949151,
+    "url": "https://github.com/qingling231011/english-rabbit-3500/releases/download/voice-pack-v5/rabbit3500-voice-pack-v5.zip",
+    "version": "5"
   },
   "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/index.html",
-  "webSha256": "462c500a5d52829cab66ef2180f4333f44e5b6ea53cd79532cd7fe2988f9d2e7",
-  "webVersion": "1.7"
+  "webSha256": "63b46f37610f0c90e29272bb70e03494796a00d0ea8e4f98b029e1263a2d912e",
+  "webVersion": "1.8"
 }
