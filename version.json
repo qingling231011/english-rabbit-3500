@@ -1,6 +1,6 @@
 {
   "changelogUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/CHANGELOG.md",
-  "releaseNotes": "v1.10：修正 wound 音标 /waʊnd/→/wuːnd/（伤口义）；其余同 v1.9（3515词、释义专升本口径修正、语音包 v6 对齐，请重新下载导入，旧包保留）。",
+  "releaseNotes": "v1.11：同步专升本700词 v3.11–v3.29（测验空格听发音/回车下一题/蓝框、词库单选直达、学习数据智能复习与练习时间间隔效果、日志30万条迁IndexedDB、出题自动读音记录与V键切换）；3515词/36天、存储键与存档码不变，语音包仍 v6 不用重新下载。",
   "voicePack": {
     "sha256": "d9d9c4a24699edf7eb823c720ca73d2ff88e12b0a1ea2c4da145bac18bb793de",
     "size": 55000962,
@@ -8,6 +8,6 @@
     "version": "6"
   },
   "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/index.html",
-  "webSha256": "ffae211904ffa636f9ecf703570a1d17201eed3e00e2e9060088058c672f0070",
-  "webVersion": "1.10"
+  "webSha256": "8714e7c500947983c57bb83936d0b7086cb9f63bcfbb5c4ae226339d717bed65",
+  "webVersion": "1.11"
 }
