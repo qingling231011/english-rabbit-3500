@@ -1,6 +1,6 @@
 {
   "changelogUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/CHANGELOG.md",
-  "releaseNotes": "v1.11：同步专升本700词 v3.11–v3.29（测验空格听发音/回车下一题/蓝框、词库单选直达、学习数据智能复习与练习时间间隔效果、日志30万条迁IndexedDB、出题自动读音记录与V键切换）；3515词/36天、存储键与存档码不变，语音包仍 v6 不用重新下载。",
+  "releaseNotes": "v1.12：同步专升本700词 v3.30–v3.54——学习数据轮次组合详情置顶默认展开、两层改版与按使用频率重排、36天热力格点格弹窗单日三趋势、按词八类3515词全覆盖、回上一题改自评整页翻题、顺序连读框选不暂停/P从框选重开、出题自动读音开/关对比与音标模糊修复、性能与布局优化；3515词/36天、存储键与存档码不变，语音包仍 v6 不用重新下载。",
   "voicePack": {
     "sha256": "d9d9c4a24699edf7eb823c720ca73d2ff88e12b0a1ea2c4da145bac18bb793de",
     "size": 55000962,
@@ -8,6 +8,6 @@
     "version": "6"
   },
   "webDownloadUrl": "https://raw.githubusercontent.com/qingling231011/english-rabbit-3500/main/index.html",
-  "webSha256": "8714e7c500947983c57bb83936d0b7086cb9f63bcfbb5c4ae226339d717bed65",
-  "webVersion": "1.11"
+  "webSha256": "55ab184efd2ae77fbd30e0e737826d5b7dda28ec9ad7e316e2ba4580df669880",
+  "webVersion": "1.12"
 }
